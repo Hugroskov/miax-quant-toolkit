@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quant-toolkit"
+version = "0.1.0"
+description = "Extracción, limpieza y análisis de series bursátiles"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "matplotlib>=3.9",
+    "requests>=2.32",
+]
+
+[project.scripts]
+quant = "quant_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

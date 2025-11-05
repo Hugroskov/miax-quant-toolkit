@@ -1,0 +1,80 @@
+# Python/venv
+.venv/
+tarea1/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.pytest_cache/
+
+# Datos locales
+data/av/*.csv
+data/av/map.json
+mc_paths.csv
+
+# Entornos/secretos
+.env
+*.env
+.DS_Store
+
+# macOS
+.DS_Store
+
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual envs (ajusta si usas otro nombre)
+tarea1/
+.venv/
+venv/
+env/
+
+# Packaging / build artefacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Linters / type checkers
+.mypy_cache/
+.ruff_cache/
+.pyright/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE/editor
+.vscode/
+.idea/
+*.iml
+
+# Logs / temp
+*.log
+*.tmp
+
+# Project data generada (mantén solo muestras pequeñas)
+data/av/**
+data/**/portfolio_report.md
+mc_paths.csv
+
+# Mantén muestras y docs
+!data/samples/**
+!docs/**
+!README.md
+!.gitignore
+
+# Variables de entorno y secretos
+.env
+.env.*
+.envrc
+*.key
+*.pem
